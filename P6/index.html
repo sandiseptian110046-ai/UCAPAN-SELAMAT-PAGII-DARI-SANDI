@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Vibes Buat Acaaa ✨🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --rose: #ff4d6d;
+      --rose-deep: #d62851;
+      --peach: #ff9e7d;
+      --cream: #fffaf5;
+      --ink: #2c181d;
+      --muted: #75525b;
+      --glass: rgba(255, 255, 255, 0.76);
+      --border: rgba(255, 255, 255, 0.92);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 15%, #ffe5ec 0%, transparent 45%),
+        radial-gradient(circle at 85% 20%, #ffd6a5 0%, transparent 45%),
+        radial-gradient(circle at 50% 90%, #ffc6d9 0%, transparent 50%),
+        linear-gradient(160deg, #fff5eb 0%, #ffe8e5 50%, #ffdbe3 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .blob {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(45px);
+      opacity: 0.65;
+      pointer-events: none;
+      z-index: 0;
+      animation: drift 9s ease-in-out infinite alternate;
+    }
+
+    .blob-1 {
+      width: 260px;
+      height: 260px;
+      background: #ffb3c6;
+      top: -60px;
+      left: -50px;
+    }
+
+    .blob-2 {
+      width: 300px;
+      height: 300px;
+      background: #ffd194;
+      bottom: -80px;
+      right: -60px;
+      animation-delay: -4s;
+    }
+
+    @keyframes drift {
+      from { transform: translate(0, 0) scale(1); }
+      to { transform: translate(22px, 18px) scale(1.08); }
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 470px;
+    }
+
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1.5px solid var(--border);
+      border-radius: 32px;
+      padding: 28px 24px 26px;
+      box-shadow:
+        0 24px 60px rgba(166, 58, 88, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      animation: cardEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes cardEnter {
+      from {
+        opacity: 0;
+        transform: translateY(26px) scale(0.96);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 77, 109, 0.2);
+      color: var(--rose-deep);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.2px;
+    }
+
+    .clock {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.65);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .avatar-ring {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fff, #ffe3ea);
+      border: 3px solid #fff;
+      box-shadow: 0 10px 25px rgba(255, 77, 109, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .avatar-ring:hover {
+      transform: scale(1.08) rotate(-4deg);
+    }
+
+    .avatar-ring:active {
+      transform: scale(0.95);
+    }
+
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    h1 span {
+      background: linear-gradient(120deg, #ff4d6d, #ff8552);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .desc {
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .prep-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .prep-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .prep-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      border: 1.5px solid rgba(255, 77, 109, 0.22);
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: linear-gradient(135deg, #ff5c7a, #ff8552);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 14px rgba(255, 92, 122, 0.28);
+    }
+
+    .message-card {
+      position: relative;
+      background: linear-gradient(145deg, #ffffff 0%, #fff4f6 100%);
+      border: 1.5px solid rgba(255, 77, 109, 0.18);
+      border-radius: 22px;
+      padding: 18px 18px 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 22px rgba(255, 77, 109, 0.08);
+    }
+
+    .tag-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--rose);
+      background: #ffe3e8;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .message-text {
+      font-size: 0.96rem;
+      line-height: 1.62;
+      font-weight: 500;
+      color: var(--ink);
+      min-height: 58px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .message-text.fade {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 10px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 13px 14px;
+      border-radius: 16px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-main {
+      background: linear-gradient(135deg, #ff4d6d, #ff7b54);
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(255, 77, 109, 0.32);
+    }
+
+    .btn-main:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 13px 26px rgba(255, 77, 109, 0.38);
+    }
+
+    .btn-soft {
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--rose-deep);
+      border: 1.5px solid rgba(255, 77, 109, 0.25);
+    }
+
+    .btn-soft:hover {
+      background: #fff0f3;
+    }
+
+    .footer-note {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      min-height: 20px;
+    }
+
+    .particle {
+      position: fixed;
+      top: -36px;
+      pointer-events: none;
+      z-index: 5;
+      animation: drop linear forwards;
+    }
+
+    @keyframes drop {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(0.9);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(108vh) rotate(520deg) scale(1.1);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .actions {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="wrapper">
+    <main class="card">
+      <div class="top-bar">
+        <span class="pill" id="greetingBadge">☀️ Pagi, Sayanggg</span>
+        <span class="clock" id="liveClock">--:--</span>
+      </div>
+
+      <div class="hero">
+        <div class="avatar-ring" id="petBtn" title="Pencet buat ganti karakter!">🐣</div>
+        <h1>Pagi, <span>Sayanggg</span>!</h1>
+        <p class="desc">
+          Udaaa bangun belumm nihh, atau masiii betah pelukan sama kasurnyaa sayanggg
+        </p>
+      </div>
+
+      <section class="prep-box" aria-label="Ceklist pagi Acaaa">
+        <div class="prep-header">
+          <span>Rutinitas bangun tidur</span>
+          <span id="prepCounter">0/3 beres</span>
+        </div>
+        <div class="prep-chips">
+          <button type="button" class="chip" data-label="Oke, nyawa udah balik ke raga.">🧠 Kumpulin nyawa duluu</button>
+          <button type="button" class="chip" data-label="Bagus, jangan langsung ngopi pas perut kosong ya.">💧 Minum air</button>
+          <button type="button" class="chip" data-label="Fix, siap bikin orang salah fokus.">🌷 Kirim pap kee akuu</button>
+        </div>
+      </section>
+
+      <section class="message-card">
+        <span class="tag-label" id="msgTag">Nyeleneh dikit</span>
+        <p class="message-text" id="msgText">
+          "Matahari udah kerja keras nih, masa Sayanggg masih betah pelukan sama guling? Mendingg samaa akuuu"
+        </p>
+      </section>
+
+      <div class="actions">
+        <button type="button" class="btn btn-main" id="nextMsgBtn">✨ Pesan Lainnya</button>
+        <button type="button" class="btn btn-soft" id="kissHugBtn">🧸 Peluk Dulu</button>
+      </div>
+
+      <p class="footer-note" id="statusText">Coba pencet karakter di atas buat ganti.</p>
+    </main>
+  </div>
+
+  <script>
+    const bank = [
+      {
+        tag: "Nyeleneh dikit",
+        text: "Matahari udah kerja keras nih, masa Sayanggg masih betah pelukan sama guling? Mending sama akuuu"
+      },
+      {
+        tag: "Jujur aja",
+        text: "sayanggg kalau baru bangun tidur pasti muka bantalnya lucu banget, jadiii pengenn liatt akuu"
+      },
+      {
+        tag: "Semangat ",
+        text: "Semangat ya Sayanggg hari ini! Kalau nanti ada yang bikin bete, inget aku bakalann terus ada disisi kamuu sayanggg (walau kadang ngeselin)."
+      },
+      {
+        tag: "Mengingatkan ",
+        text: "Jangan lupa sarapan ya, Sayanggg. Akuu pengen beliin kamuu mam tapii bellumm tau alamatt kamuuu hummm, sediii."
+      },
+      {
+        tag: "Manja tipis",
+        text: "Pagi-pagi udah kepikiran Sayanggg Aja. Emang yaaa walaupunnn kamuu kadang ngeselinn tapii ngangeninn bangetttt."
+      },
+      
+    ];
+
+    const pets = ["🐣", "🧸", "🐱", "🐰", "🐼", "🍓"];
+    let petIdx = 0;
+    let lastMsgIdx = 0;
+    let affectionCount = 0;
+
+    const msgTag = document.getElementById("msgTag");
+    const msgText = document.getElementById("msgText");
+    const nextMsgBtn = document.getElementById("nextMsgBtn");
+    const kissHugBtn = document.getElementById("kissHugBtn");
+    const petBtn = document.getElementById("petBtn");
+    const statusText = document.getElementById("statusText");
+    const liveClock = document.getElementById("liveClock");
+    const greetingBadge = document.getElementById("greetingBadge");
+    const chips = document.querySelectorAll(".chip");
+    const prepCounter = document.getElementById("prepCounter");
+
+    function updateClockAndGreeting() {
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, "0");
+      const mm = String(now.getMinutes()).padStart(2, "0");
+      liveClock.textContent = `${hh}:${mm}`;
+
+      const h = now.getHours();
+      if (h < 11) {
+        greetingBadge.textContent = "☀️ Pagi, Acaaa!";
+      } else if (h < 15) {
+        greetingBadge.textContent = "🌤️ Siang, Acaaa!";
+      } else if (h < 19) {
+        greetingBadge.textContent = "🌇 Sore, Acaaa!";
+      } else {
+        greetingBadge.textContent = "🌙 Malem, Acaaa!";
+      }
+    }
+    updateClockAndGreeting();
+    setInterval(updateClockAndGreeting, 15000);
+
+    function rainEmojis(list, total = 15) {
+      for (let i = 0; i < total; i++) {
+        setTimeout(() => {
+          const el = document.createElement("span");
+          el.className = "particle";
+          el.textContent = list[Math.floor(Math.random() * list.length)];
+          el.style.left = Math.random() * 100 + "vw";
+          el.style.fontSize = (1.15 + Math.random() * 1.1) + "rem";
+          const sec = 2.4 + Math.random() * 1.8;
+          el.style.animationDuration = sec + "s";
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), sec * 1000);
+        }, i * 75);
+      }
+    }
+
+    nextMsgBtn.addEventListener("click", () => {
+      let idx;
+      do {
+        idx = Math.floor(Math.random() * bank.length);
+      } while (idx === lastMsgIdx && bank.length > 1);
+      lastMsgIdx = idx;
+
+      msgText.classList.add("fade");
+      setTimeout(() => {
+        msgTag.textContent = bank[idx].tag;
+        msgText.textContent = `"${bank[idx].text}"`;
+        msgText.classList.remove("fade");
+      }, 170);
+
+      rainEmojis(["💖", "✨", "🌸", "🐣", "🫶"], 12);
+      statusText.textContent = "Nih pesan lainnya buat Acaaa.";
+    });
+
+    kissHugBtn.addEventListener("click", () => {
+      affectionCount += 1;
+      rainEmojis(["🧸", "😘", "❤️", "🤗", "💕"], 18);
+      statusText.textContent = `Peluk ke-${affectionCount} buat Acaaa udah dikirim. Dibales ya!`;
+    });
+
+    petBtn.addEventListener("click", () => {
+      petIdx = (petIdx + 1) % pets.length;
+      petBtn.textContent = pets[petIdx];
+      rainEmojis([pets[petIdx], "✨"], 7);
+      statusText.textContent = `Ganti jadi ${pets[petIdx]} dulu nih.`;
+    });
+
+    chips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        chip.classList.toggle("active");
+        const activeCount = document.querySelectorAll(".chip.active").length;
+        prepCounter.textContent = `${activeCount}/${chips.length} beres`;
+        if (chip.classList.contains("active")) {
+          statusText.textContent = chip.dataset.label;
+          rainEmojis(["✨", "🌸"], 5);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
